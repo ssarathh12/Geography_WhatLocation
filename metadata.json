@@ -1,0 +1,6 @@
+{
+  "name": "Terra Engine",
+  "description": "Geography isn't just borders on a map. Explore how topography, climate, water, and trade chokepoints form one giant connected engine governing survival, history, and global economics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
